@@ -1,0 +1,9 @@
+{
+  "name": "CivicConnect: Unified Civic Platform",
+  "description": "A comprehensive civic engagement platform connecting citizens, field officers, and city administrators for efficient urban maintenance and governance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
